@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website!</title>
+ <link rel="stylesheet"   href="style.css">
+</head>
+<body>
+<h1 class="main-title">Look At My First Website EVER!</h1>
+<h2 class="d">A Simple Description Of Who I am:</h2>
+
+<div id="nono">
+<p>
+    <span class="n">● NAME:</span>
+    <span class="m">Menna Mohammed</span>
+
+</p>
+
+<p>
+    <span class="a">● AGE:</span>
+    <span class="a-16">16 years old</span>
+</p>
+
+<p>
+    <span class="M">● MAJOR TO BE:</span>
+    <span class="A">AI & Robotics Engineer</span>
+</p>
+
+<p>
+    <span class="h">● HOBBIES:</span>
+    <span class="l">Learning English and Programming</span>
+</p>
+</div>
+<hr class="middle-line">
+
+<button>omg look here>>></button>
+<a href="https://www.google.com/search?q=funny+monkey&oq=funny+monk&gs_lcrp=EgZjaHJvbWUqBwgAEAAYgAQyBwgAEAAYgAQyBggBEEUYOTIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIICAUQABgWGB4yCAgGEAAYFhgeMgoIBxAAGAoYFhgeMggICBAAGBYYHjIICAkQABgWGB4yCAgKEAAYFhgeMggICxAAGBYYHjIICAwQABgWGB4yCAgNEAAYFhgeMggIDhAAGBYYHtIBCDc5MjFqMGo3qAIUsAIB8QX8TSn7LhLgeA&client=tablet-android-samsung-ss&sourceid=chrome-mobile&ie=UTF-8#sv=CAMScRoyKhBlLTI3OEFLZFpFQVljTlZNMg4yNzhBS2RaRUFZY05WTToOb2V5dFQzallzV3pFRk0gBCoxChtfYXNkT2FzbXVMdjNzN004UHV1dlQyUTRfMjUSEGUtMjc4QUtkWkVBWWNOVk0YADABSgQIARACGAcgsKbkxgU6AEoIEAIYASACKAE" target="_blank">HAHA click!</a>
+<h3>Okay pardon me lol</h3>
+<button>Click again and trust me>>></button>
+<a href="https://www.google.com/search?sca_esv=46bf259341182f74&sxsrf=APpeQnuTGj8YWuWq64nfkdfoqwfgcrec4g:1783551220347&udm=2&fbs=ABfTbFXWVSDcBhRpw0TOfKCAySlXeRadTIsRADeLPc1l2gjh0SQ52d9tdBsHVm28Q4PcmMC7uKhfRsZXQLfc8xOiJ1ryggD2oZ7Ka3H4KiIM4T5wR2KjqR0hsxEcEb1By_KfY7MkhlbPUPyid8H2AgamF6p2NRXd9fwQF0YBfcrAOZrZZp1PRrH3OxL5A2GfATDXVvK-b9vtF0dYapvfG6mqIygiUpXKUizn1r1WI4uWH8bBQm1dVqzq0eif470NNRudL5DqimPcdrqO0iR4jul5RAR7trDikQ&q=you+are+pretty&sa=X&ved=2ahUKEwiQtLWHlsSVAxXb1QIHHbNEPZcQtKgLegQIFhAB&biw=1280&bih=800&dpr=1.5#sv=CAMSZBoyKhBlLVBxcjc5QnJBRHpmUnFNMg5QcXI3OUJyQUR6ZlJxTToOLTRMdTNRWEhHRThKMU0gBCokCg41Mk1pcUFEOHRyQnloTRIQZS1QcXI3OUJyQUR6ZlJxTRgAMAFKBAgBEAIYByDkzISsB0oIEAIYASACKAE" target="_blank">pwwwease click</a>
+<h2>Now Let's Know You, Sunshine~</h2>
+
+<form>
+    <div class="fg">
+    <label class="my" for="name">Your Name</label>
+    <input type="text" id="name" placeholder="Enter Your Name">
+    </div>
+
+<br></br>
+
+    <div class="fg">
+    <label class="my" for="age">Your age</label>
+    <input type="number" id="age" placeholder="Enter Your Age">
+    </div>
+
+    <br></br>
+
+    <div class="fg">
+        <label class="my" for="hobby">Your Favourite Hobby</label>
+        <input type="text" id="hobby" placeholder="Enter Your Favourite Hobby">
+    </div>
+
+    <button class="yes" type="submit">Submit Everything</button>
+
+</form>
+
+<h2 class="o">Oh, Sweetheart, You're Such An Amazing Person!</h2>
+
+
+<br></br>
+
+<div></div>
+<h4>Thank you very much.</h4>
+</div>
+<div>
+    <h5>
+    <span class="hi">Menna</span>
+    , The Coder.</h5>
+
+</div>
+</body>
+
+</html>

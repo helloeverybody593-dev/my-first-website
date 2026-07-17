@@ -1,0 +1,279 @@
+body {
+    font-family: 'Fredoka', Arial, sans-serif;
+    background-color: #e1e1ff75;
+    text-align: center;
+}
+
+.main-title {
+    text-align: center;
+    color:#638ecb;
+    font-size: 40px;
+    margin-bottom: 50px;
+    display: block;
+}
+
+#nono {
+    margin: 30px;
+    flex-direction: column;
+    text-align: center;
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+
+#nono img {
+    width: 100px;
+    border-radius:50%;
+}
+.d {
+color: #ff278175;
+}
+
+.n {
+    color: #a15082;
+}
+
+.m {
+    color: #476ea8;
+}
+
+.a {
+    color: #a15082;
+}
+
+.a-16 {
+    color: #476ea8;
+}
+
+.M {
+     color: #a15082;
+}
+
+.A {
+    color: #476ea8;
+}
+
+.h {
+    color: #a15082;
+}
+
+.l {
+    color: #476ea8;
+}
+.middle-line {
+    border: none;             
+    height: 3px;              
+    background-color: #f79cd4;
+    width: 100%;             
+    margin: 20px 0;          
+}
+
+button {
+    background-color: #f79cd4;
+    color: #FFFFFF;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+}
+
+h3 {
+    color: #476ea8;
+}
+
+h2 {
+    color: #254169;
+}
+
+.o {
+    color: #f79cd4;
+}
+
+.fg {
+    display: flex;
+    margin-bottom: 5px;
+    align-items: center;
+    flex-direction: column;
+}
+
+.my {
+    color: #2c5282;        
+    font-weight: bold;     
+    margin-bottom: 8px; 
+    font-size: 18px;  
+    text-align: center;
+}
+
+input {
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #0077ff;
+    border-radius: none;
+    width: 250px;
+    text-align: center;
+    
+}
+h4,
+h5 {
+    color: #638ecb;
+    text-align: center;
+}
+
+.hi {
+    color: #f79cd4;
+}
+
+.yes {
+   background-color: #f79cd4;
+    color: #FFFFFF;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px; 
+    margin: 12px 12px 12px 0;
+}
+
+input:hover {
+    border-color: #fcb4ff;
+    background-color: #ffedf8;
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid #fcb4ff; 
+    background-color: #ffedf8;
+}
+
+button {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #a15082;
+}
+
+a {
+    color: #3fc2ff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff00d4;
+}
+
+.funny,
+.fun {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.funny {
+justify-content: flex-end;
+}
+
+.fun img,
+.funny img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.funny img {
+    margin: 0;
+}
+.cards-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 25px;
+    margin: 30px auto;
+    width: 100%;
+    max-width: 900px;
+}
+
+.info-card {
+    background-color: #ffffff;
+    border: 2px solid #a7dcff;
+    border-radius: 12px;
+    padding: 25px 20px;
+    width: 230px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.info-card:hover {
+    border-color: #fcb4ff;
+    transform: translateY(-5px); 
+    box-shadow: 0 6px 12px rgba(252, 180, 255, 0.3);
+    position: relative;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    margin-bottom: 30px;
+}
+
+.navbar h2 {
+    color: #fcb4ff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 7px;
+}
+
+.nav-links a {
+     color:#a15082;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #1d557a;
+}
+
+.badge {
+    position: absolute;
+    top: 16px;
+    left: 45%;
+    background-color: #f79cd4;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    box-shadow: 0 2px 5px rgba(100, 3, 57, 0.473);
+}
+
+.banner {
+    position: relative;
+    margin-top: 40px;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.banner img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.banner-text {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    color: white;
+    max-width: 400px;
+}
+
+.banner-text h2{
+    color: white;
+    margin: 0 0 10px 0;
+    font-size: 28px;
+}
